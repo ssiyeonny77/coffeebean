@@ -1,0 +1,218 @@
+@charset "utf-8";
+
+
+/* index.css */
+
+/* 구글 웹폰트
+1) 영문
+ Use a value from 300 to 900
+   font-family: "Merriweather", serif;
+
+2) 한글
+  font-family: "Nanum Gothic", sans-serif;
+  font-weight: 400 | 700 | 800;
+  
+*/
+/* reset.css */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: 100%;
+}
+
+ul,
+ol,
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  display: block;
+}
+
+
+.clear::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+fieldset {
+  border: none;
+}
+
+legend {
+  display: none;
+}
+
+header {
+  width: 100%;
+  background-color: lightgray;
+}
+
+header .all-header {
+  width: 1280px;
+  margin: 0 auto;
+ /*  height: 190px; */
+ /*  outline: 2px solid red; */
+}
+
+
+.all-header .header-top {
+
+  margin: 0 auto;
+  height: 50px;
+  /* outline: 1px solid blue; */
+
+}
+
+.all-header .header-top ul {
+  float: right;
+
+}
+
+.all-header .header-top ul li {
+
+  /* outline: 2px solid lime; */
+  margin-right: 10px;
+  display: inline-block;
+  line-height: 50px;
+}
+
+.all-header .header-top ul li:last-child {
+  background-color: #000;
+  width: 70px;
+  height: 50px;
+  text-align: center;
+  margin: 0;
+}
+
+.all-header .header-top ul li:last-child a img {}
+
+.all-header .header-top ul li a {
+  color: #000;
+  font-size: 14px;
+}
+
+.all-header .header-bottom {
+  outline: 2px solid plum;
+ background-color: #fff;
+ width: 1280px;
+ padding: 20px 0 20px 0;
+ box-sizing: border-box;
+ 
+
+}
+
+.header-bottom .logo {
+  outline: 2px solid orange;
+  display: inline-block;
+   position: relative;
+}
+.header-bottom .logo img {
+  display: block;
+}
+
+
+.header-bottom nav {
+  /* background-color: aqua; */
+   display: inline-block;
+   
+   
+}
+.header-bottom nav ul li {
+  outline: 2px solid red;
+  display: inline-block;
+  margin-right: 30px;
+  
+  
+ 
+}
+
+.header-bottom .search {
+  float: right;
+}
+
+main {
+
+}
+
+section .promotion {
+  background-image: url(../img/main_event.jpg);
+  width: 1900px;
+  height: 400px;
+  font-size: 0;
+}
+
+section .md-pick {
+  width: 1280px;
+   /* background-color: aquamarine; */
+   margin: 0 auto;
+}
+section article h2 {
+  text-align: center;
+  font-size: 1.5rem;
+  color: rgb(243, 130, 0);
+  /* outline: 1px solid black; */
+  padding: 20px 0;
+}
+
+.md-pick .mp_con {
+ /*  outline: 2px solid red; */
+  padding: 0 30px;
+  
+}
+
+.md-pick .mp_con .mp_box {
+/*   outline: 2px solid lime; */
+  display: inline-block;
+  text-align: center;
+}
+
+.mp_con .txt_box .title {
+  font-weight: 600;
+  font-size: 14px;
+  /* outline: 2px solid red; */
+  margin-bottom: 10px;
+}
+.mp_con .txt_box .title a {
+  color: #000;
+}
+
+.mp_con .txt_box .des {
+  font-size: 13px;
+}
+
+.mp_con .txt_box .price {
+  font-size: 13px;
+  font-weight: 500;
+  color: rgb(207,102,26);
+}
+
+section .new {
+  /* background-color: cadetblue; */
+  width: 1280px;
+  margin: 0 auto;
+  padding-bottom: 40px;
+}
+
+section .new .new_con {
+  /* outline: 2px solid red; */
+
+}
+.new .new_con .new_box {
+  outline: 2px solid red;
+  
+  float: left;
+  text-align: center;
+  
+}

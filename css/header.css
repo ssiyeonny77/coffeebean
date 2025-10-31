@@ -1,0 +1,152 @@
+@charset "utf-8";
+
+/* .header.css */
+
+header {
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-bottom: 1px solid #eee;
+    position: fixed;
+    left: 0;
+    top: 0;
+
+    z-index: 9999;
+}
+
+
+header .header-top {
+    width: 100%;
+    background-color: lightgray;
+    height: 40px;
+    line-height: 40px;
+}
+
+header .header-top ul {
+    width: 1280px;
+    margin: 0 auto;
+    text-align: right;
+    /* 부모를 포함한 상위요소에 적용되는 경우 인라인요소는 글자처럼 취급  li의 상위요소, 인라인이므로*/
+    /* outline: 2px solid red; */
+
+}
+
+header .header-top ul li {
+    float: none;
+    display: inline-block;
+    margin-left: 10px;
+
+    /* outline: 1px solid blue; */
+}
+
+header .header-top ul li:last-child {}
+
+header .header-top ul li:last-child a {
+    width: 60px;
+    background: rgb(47, 28, 17) url(../img/ico_user_info_line.png) no-repeat center;
+
+    text-indent: -9999px;
+    text-align: left;
+    /* text-align이 ul로 영향을 받아서 오른쪽에 있으므로 text align을 안쓰면 오른쪽 끝에 붙어 있음.왼쪽으로 바꿔줘야 text-indent의 속성이 적용될수있다. */
+    /* 상위요소 ul의 text-align값이 right으로 되어있어서 a태그 안의 내용이 li 공간 안에 오른쪽으로 정렬, text-indnet로 시작지점이 바뀌었음에도 a의 글자가 오른쪽으로 정렬되어 li내용이 겹쳐보이므로 text-align을 left로 변경!! */
+}
+
+
+header .header-bottom {
+    /* background-color: aquamarine; */
+    width: 1280px;
+    margin: 0 auto;
+    height: 100px;
+    /* 높이가 있어서 자식들은 자동으로 float해제가 되었음
+    굳이 해제를 하지 않았음 자동으로 되었기 때문에 */
+  /*   position: relative; */ /* .gnb의 기준 */
+    
+}
+
+header .header-bottom .logo {
+   /*  outline: 1px solid red; */
+    float: left;
+    /* 너비를 넣기전에는 너비는 내용만큼임 */
+    height: 100%;
+    padding: 15px 0;
+    box-sizing: border-box;
+    /* padding을 줘서 boxsizing으로 넘치는걸 하지않게하기위해 */
+    margin-right: 50px;
+}
+
+header .header-bottom .logo a {}
+
+header .header-bottom .logo a img {
+    height: 70px;
+    display: block;
+}
+
+header .header-bottom .gnb {
+    /* outline: 1px solid red; */
+    float: left;
+    /* position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 66%; */
+    
+
+}
+
+header .header-bottom .gnb ul {}
+
+header .header-bottom .gnb ul li {
+    margin: 0 15px;
+}
+
+header .header-bottom .gnb ul li a {
+    line-height: 100px;
+    /* 메뉴를 각각 클릭해야해서 ul li말고 a에 line height를 준다. */
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    color: rgb(47, 28, 17);
+    text-transform: uppercase;
+    /* 나는 원래부터 대문자로 써서 괜찮음 소문자로 쓰면 저렇게 하면됨! */
+}
+
+header .header-bottom .search {
+    /* outline: 1px solid red; */
+    float: right;
+    height: 100%;
+    padding: 35px 0;
+    box-sizing: border-box;
+}
+
+.search fieldset {
+    border: none;
+    display: inline-block;
+    vertical-align: middle; /* inline성격이여야 적용가능 */
+}
+
+.search legend {
+    display: none;
+}
+
+.search input {
+    border: none;
+    outline: none;
+    height: 30px;
+
+
+}
+
+.search input[type="search"] {
+    border-bottom: 1px solid #ccc;
+}
+
+.search input[type="submit"] {
+    background-color: transparent;
+    background-image: url(../img/ico_search.png);
+    background-repeat: no-repeat;
+    background-position: right;
+    font-size: 0;
+    width: 24px;
+    cursor: pointer;
+    vertical-align: middle;
+    /* outline: 1px solid red; */
+}

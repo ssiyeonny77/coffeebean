@@ -1,0 +1,258 @@
+@charset "utf-8";
+
+/* index.css */
+
+main {
+    width: 100%;
+    max-width: 1920px;
+    /* 최대의 너비 더 넘치지 않게 */
+    margin: 140px auto 80px;
+    /*  outline: 2px solid red; */
+}
+
+main .promotion {
+    width: 100%;
+    height: 700px;
+    /* 높이를 왜 넣었는지 생각하기 */
+    background: url(../img/main_forest.jpg) no-repeat center top/cover;
+}
+
+main .promotion a {
+    /* display: none; */
+
+    /* background-color: tomato; */
+    width: 100%;
+    height: 100%;
+    font-size: 0;
+}
+
+main .event {
+    width: 100%;
+}
+
+main .event img {
+    width: 100%;
+    display: block;
+    /* a로 태그를 안한건 상위요소...??? */
+}
+
+/* section */
+
+section {
+    /* background-color: bisque; */
+}
+
+section>article {}
+
+article.md-pick {
+    width: 1280px;
+    margin: 0 auto 100px;
+    /*  outline: 3px solid red; */
+}
+
+article.md-pick .content {
+    /* background-color: burlywood; */
+}
+
+article.md-pick .content .md-box {
+    width: 25%;
+
+    float: left;
+    text-align: center;
+    /*     outline: 2px solid red; */
+}
+
+.md-box .photo {
+    margin-bottom: 30px;
+    position: relative;
+    /* .quick의 기준 */
+
+    /* outline: 2px solid blue; */
+}
+
+.md-box .photo img {
+    width: 100%;
+    /* md-box가 상위요소이므로 그 공간을 100%로 채운다는 의미 */
+    display: block;
+    /* img의 남은 공간을 채워주기 위해서  */
+}
+
+.md-box .photo .quick {
+    background-color: rgb(243, 130, 0);
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 18px;
+    text-transform: uppercase;
+    color: white;
+    letter-spacing: 1.2px;
+
+
+
+    position: absolute;
+    left: 50%;
+    bottom: 20%;
+    transform: translateX(-50%);
+
+    display: none;
+
+}
+
+/* hover 적용! */
+.md-box .photo:hover img {
+    opacity: 0.4;
+
+}
+
+.md-box .photo:hover .quick {
+    display: inline-block;
+}
+
+.md-box .caption {
+    padding: 0 5%;
+}
+
+.md-box .caption h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.md-box .caption h3 a:hover {
+    color: rgb(207, 102, 26);
+    text-decoration: underline;
+}
+
+.md-box .caption p {
+    margin-bottom: 10px;
+}
+
+.md-box .caption p.des {}
+
+.md-box .caption p.price {
+    color: rgb(207, 102, 26);
+    font-weight: 700;
+}
+
+article.new {
+    width: 1280px;
+    margin: 0 auto 100px;
+
+}
+
+article.new .content {
+    /*  background-color: greenyellow; */
+}
+
+article.new .content ul {}
+
+article.new .content ul li {
+    /*    outline: 2px solid red; */
+    width: 32%;
+
+}
+
+article.new .content ul li~li {
+    margin-left: 2%;
+}
+
+article.new .content ul li>a {
+    /* img를 담는 박스 */
+    /*  outline: 3px solid blue; */
+    margin-bottom: 30px;
+    overflow: hidden;
+}
+
+article.new .content ul li>a img {
+    width: 100%;
+    display: block;
+    transition: all 0.5s;
+}
+
+/* hover 효과 */
+article.new .content ul li>a:hover img {
+    transform: scale(1.5);
+}
+
+article.new .content ul li h3 {
+    font-size: 18px;
+    text-align: center;
+    font-weight: 700;
+    color: rgb(207, 102, 26)
+        /* a reset에서 컬러를 inherit으로 했기 때문 */
+}
+
+article.instagram {
+    width: 100%;
+    background-color: rgb(124, 81, 161);
+    padding: 80px 0;
+}
+
+article.instagram .sec-title {
+    color: rgb(255, 255, 255);
+    font-family: "Nanum Gothic", sans-serif;
+
+}
+
+article.instagram .thumb {
+    margin-bottom: 50px;
+}
+
+article.instagram .thumb ul {}
+
+article.instagram .thumb ul li {
+    width: 16.66%;
+    /* 100%기준으로 1/6 */
+    overflow: hidden;
+    /*  outline: 2px solid lime; */
+}
+
+article.instagram .thumb ul li img {
+    width: 100%;
+    /* li기준으로 16.66이 100%임 */
+    display: block;
+
+    transition: all 0.6s;
+}
+
+article.instagram .thumb ul li:hover img {
+    transform: scale(1.2);
+    opacity: 0.7;
+}
+
+/* 버튼1 디자인 */
+article.instagram .follow-button {
+    /* background-color: yellow; */
+   text-align: center;
+}
+
+article.instagram .follow-button a {
+    background-color: rgb(243, 130, 0);
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+    display: inline-block;
+    padding: 10px 20px;
+     
+}
+
+/* display속성이 인라인 부분으로 해서 상위요소인 .follow-button에는 text align 사용가능 *
+   */
+
+/* 버튼 디자인2 */
+
+/* article.instagram .follow-button {
+    background-color: rgb(243, 130, 0);
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+
+    display: inline-block;
+    padding: 10px 20px;
+
+    
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+} */
